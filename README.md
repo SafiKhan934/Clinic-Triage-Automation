@@ -206,6 +206,13 @@ Clinic-Triage-Automation/
 └── README.md
 ```
 
+## Technical Documentation
+
+For a detailed explanation of the workflow architecture, components, configuration, validation, routing logic, and safety considerations, refer to the technical documentation below.
+
+📄 [View Technical Documentation](Clinic-Triage-Automation-Technical-Documentation.pdf)
+
+
 ## Setup & Configuration
 
 The workflow JSON files are sanitized portfolio templates. They are not ready to run immediately after import.
